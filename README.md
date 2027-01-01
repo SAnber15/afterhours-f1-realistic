@@ -8,9 +8,20 @@ An empty track teaches you where to brake. A full grid makes you decide what to 
 
 **Best on PC with a force feedback wheel, controller or keyboard.**
 
-[![F1 Realistic · Download the 23s trailer](media/film.jpg)](https://github.com/SAnber15/afterhours-f1-realistic/releases/download/showcase/f1-realistic-trailer.mp4)
+## Trailer
 
-[Download trailer · 23s](https://github.com/SAnber15/afterhours-f1-realistic/releases/download/showcase/f1-realistic-trailer.mp4) &nbsp; / &nbsp; [Social cut · 12.65s · landscape](https://github.com/SAnber15/afterhours-f1-realistic/releases/download/showcase/f1-realistic-social.mp4) &nbsp; / &nbsp; MP4 · 1080p60
+https://github.com/user-attachments/assets/ba6aecea-b2dd-4527-8cd4-8c7de1cbfd0d
+
+[Download the trailer · 23s · 1080p60 MP4](https://github.com/SAnber15/afterhours-f1-realistic/releases/download/showcase/f1-realistic-trailer.mp4)
+
+<details>
+<summary>Watch the social cut · 12.65s · landscape</summary>
+
+https://github.com/user-attachments/assets/60f90fbd-88cc-4c46-97ca-fe283d0757c6
+
+[Download the social cut · 1080p60 MP4](https://github.com/SAnber15/afterhours-f1-realistic/releases/download/showcase/f1-realistic-social.mp4)
+
+</details>
 
 ## One lap to make it stick
 
