@@ -32,11 +32,11 @@ An empty track teaches you where to brake. A full grid makes you decide what to 
 
 Hold Shift and W, then release only Shift when the five red lights go out. On a controller, hold A or Cross with the right trigger and release the button at lights out.
 
-| Action | Keyboard | Controller |
+| Action | Keys | Pad |
 |---|---|---|
 | Steer | A / D | Left stick |
-| Accelerate / brake | W / S | RT / LT or R2 / L2 |
-| Downshift / upshift | Q / E | LB / RB or L1 / R1 |
+| Gas / brake | W / S | RT / LT or R2 / L2 |
+| Shift down / up | Q / E | LB / RB or L1 / R1 |
 | Look behind | Hold B | Hold L3 or R3 |
 | Recover | R | X or Square |
 
